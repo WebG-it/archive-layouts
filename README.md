@@ -22,7 +22,7 @@ and featured pages.
 PHP 8.4, YOOtheme Pro 5.0.51, together with Essentials for YOOtheme Pro 3.0.15 and 4SEO 7.2.0
 ([tested compatibility](./docs/yooarchive/USAGE.md#tested-compatibility)).
 
-**Install**: download `plg_system_yooarchive-2.0.1.zip` from the
+**Install**: download `plg_system_yooarchive-2.0.2.zip` from the
 [releases](https://github.com/WebG-it/archive-layouts/releases) (or [dist/](./dist)), then
 *System > Install > Extensions > Upload Package File*. Full guide: [USAGE.md](./docs/yooarchive/USAGE.md)
 (italiano: [USO.md](./docs/yooarchive/USO.md)).

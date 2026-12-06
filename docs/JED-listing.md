@@ -5,14 +5,14 @@ Description must be in English.
 | Field | Value |
 |---|---|
 | Extension Name | `Archive Layouts for YOOtheme` |
-| Version | `2.0.1` |
-| Extensions file | `dist/plg_system_yooarchive-2.0.1.zip` |
+| Version | `2.0.2` |
+| Extensions file | `dist/plg_system_yooarchive-2.0.2.zip` |
 | Includes external libraries | No |
 | Category | `Style & Design` if a page builder / templating entry is offered, otherwise `News Display` > `Articles Display` (to confirm in the form) |
 | Tags | yootheme, archive, builder, articles, layout |
 | Project homepage | https://github.com/WebG-it/archive-layouts |
 | Download | https://github.com/WebG-it/archive-layouts/releases |
-| Direct download URL | https://raw.githubusercontent.com/WebG-it/archive-layouts/main/dist/plg_system_yooarchive-2.0.1.zip |
+| Direct download URL | https://raw.githubusercontent.com/WebG-it/archive-layouts/main/dist/plg_system_yooarchive-2.0.2.zip |
 | Support | https://github.com/WebG-it/archive-layouts/issues |
 | Documentation | https://github.com/WebG-it/archive-layouts/blob/main/docs/yooarchive/USAGE.md |
 | Demo | empty |

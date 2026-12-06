@@ -5,6 +5,15 @@
         <element>yooarchive</element>
         <type>plugin</type>
         <folder>system</folder>
+        <version>2.0.2</version>
+        <change>
+            <item>The name of the update site is now &quot;Archive Layouts&quot;. Sites that came from the old shared WebG catalog showed the generic name &quot;WebG Joomla Extensions&quot;, which Joomla never changes by itself: the update renames the update site of this plugin (only its name, the address is the same). Nothing else changes: same code, same behaviour, your settings are kept.</item>
+        </change>
+    </changelog>
+    <changelog>
+        <element>yooarchive</element>
+        <type>plugin</type>
+        <folder>system</folder>
         <version>2.0.1</version>
         <change>
             <item>The update server moved to its own repository (https://github.com/WebG-it/archive-layouts): the plugin checks for updates there instead of the shared WebG collection. Nothing else changes: same code, same behaviour, your settings are kept.</item>

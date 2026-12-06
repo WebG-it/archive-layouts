@@ -196,6 +196,10 @@ class PlgSystemYooarchiveInstallerScript extends InstallerScript
             $this->removeFiles();
         }
 
+        if ($type === 'update' || $type === 'discover_install') {
+            $this->renameUpdateSite();
+        }
+
         if ($type === 'update' && $this->hasOldAutomationSettings()) {
             $app->enqueueMessage(Text::_('PLG_SYSTEM_YOOARCHIVE_UPDATE_AUTOMATION_MOVED'), 'info');
         }
@@ -218,5 +222,35 @@ class PlgSystemYooarchiveInstallerScript extends InstallerScript
 
         return $old && (int) $this->params($old)->get('target_catid', 0) > 0
             && $this->getPlugin($db, 'autoarchive') !== null;
+    }
+
+    /**
+     * Joomla changes only the address of the update site a site already has, never its name: sites
+     * that came from the old shared WebG catalog keep showing "WebG Joomla Extensions". This gives
+     * the update site of this plugin the name declared in the manifest.
+     *
+     * @return  void
+     *
+     * @since   2.0.2
+     */
+    private function renameUpdateSite(): void
+    {
+        $name     = 'Archive Layouts';
+        $location = 'https://raw.githubusercontent.com/WebG-it/archive-layouts/main/collection.xml';
+
+        try {
+            $db    = Factory::getContainer()->get(DatabaseInterface::class);
+            $query = method_exists($db, 'createQuery') ? $db->createQuery() : $db->getQuery(true);
+            $query->update($db->quoteName('#__update_sites'))
+                ->set($db->quoteName('name') . ' = :name')
+                ->where($db->quoteName('location') . ' = :location')
+                ->where($db->quoteName('name') . ' != :current')
+                ->bind(':name', $name)
+                ->bind(':location', $location)
+                ->bind(':current', $name);
+            $db->setQuery($query)->execute();
+        } catch (\Throwable $e) {
+            // The name is cosmetic: never fail an update because of it.
+        }
     }
 }

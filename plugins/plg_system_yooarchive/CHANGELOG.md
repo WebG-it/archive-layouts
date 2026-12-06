@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 (2026-12-06)
+
+The name of the update site is now "Archive Layouts". Sites that came from the old shared WebG catalog showed the generic name "WebG Joomla Extensions", which Joomla never changes by itself: the update renames the update site of this plugin (only its name, the address is the same). Nothing else changes: same code, same behaviour, your settings are kept.
+
 ## 2.0.1 (2026-10-17)
 
 Update server only. The update server moved to its own repository (https://github.com/WebG-it/archive-layouts): the plugin checks for updates there instead of the shared WebG collection. Nothing else changes: same code, same behaviour, your settings are kept.
