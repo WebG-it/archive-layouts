@@ -1,10 +1,12 @@
 # Changelog
 
+## 2.0.3 (2026-12-06)
+
+Correction of the release date: the manifest now carries the full date of the release (2026-12-06) instead of the month only. Nothing else changes: same code, same behaviour, your settings are kept.
+
 ## 2.0.2 (2026-12-06)
 
 The name of the update site is now "Archive Layouts". Sites that came from the old shared WebG catalog showed the generic name "WebG Joomla Extensions", which Joomla never changes by itself: the update renames the update site of this plugin (only its name, the address is the same). Nothing else changes: same code, same behaviour, your settings are kept.
-
-Note for maintainers: the manifest of 2.0.2 carries `creationDate` 2026-12 (month only). From the next release the manifest carries the full release date (for example 2026-12-06), the same date as the CHANGELOG, the package and the update files.
 
 ## 2.0.1 (2026-10-17)
 
